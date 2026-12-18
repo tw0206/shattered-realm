@@ -1,0 +1,12 @@
+本遊戲使用的 3D 模型來自 KayKit（作者 Kay Lousberg，www.kaylousberg.com），授權為 CC0（公眾領域，可自由使用）。
+- KayKit : Adventurers Character Pack 1.0（英雄角色、武器、動作）
+- KayKit Character Pack : Skeletons 1.0（敵人）
+- KayKit : Medieval Hexagon Pack 1.0（防禦塔、商店、樹木、岩石、山）
+來源：https://github.com/KayKit-Game-Assets
+chars.js / env.js 是用 test/pack_assets.py 從原始檔轉出來的內嵌資料。
+- KayKit : Adventurers Character Pack 2.0 免費版（遊俠薇拉的身體與弓；鬍子與粗眉在打包時拿掉）
+  來源：https://kaylousberg.itch.io/kaykit-adventurers　chars2.js 是用 test/pack_ranger.py 轉出來的。
+
+新增的怪物與無限模式首領模型來自 Quaternius 的 Ultimate Monsters（quaternius.com），授權為 CC0。
+來源：https://poly.pizza/bundle/Ultimate-Monsters-Bundle-5oyGWAmOB6
+monsters.js 是用 test/pack_monsters.py 從 test/monsters_src 轉出來的內嵌資料。
